@@ -29,7 +29,10 @@ Shape file (.shp) contains point / line / polygon
 
 ## Questions/To-Do List
 * Separating UI from data
-* Adding input box for address
+* Adding input box for user to enter address and find nearest storm drain
+* Indicating areas outside of region (ex: gray-out?)
+* Using census blocks to compare water usage with # of residents vs. industrial water waste, income levels
+* Converting polygon data as .shp files to GeoJSON (because Mapbox only takes GeoJSON data)
 * Where is the geodata/coordinates stored on Mapbox? > back-end?
 * Referring to data
 * Returning [Mapbox geocoder](https://www.mapbox.com/mapbox-gl-js/example/mapbox-gl-geocoder/) > Where is search bar getting the location? https://github.com/codelaboc/CA-Stormwater-Data-Challenge/issues/9
