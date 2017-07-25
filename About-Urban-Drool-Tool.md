@@ -4,7 +4,9 @@ _Welcome to the Urban Drool Tool docs!_
 [Project board](https://github.com/codelaboc/CA-Stormwater-Data-Challenge/projects/1)
 
 ## Tools
-.zip of data in R (includes .dbf) from OC Public Works & Moulton Niguel Water District, Mapbox Studio (ask Leigh for account info) + Mapbox GL JS API, GitHub Pages (Jekyll)
+* .zip of data in R (includes .dbf) from OC Public Works & Moulton Niguel Water District
+* Mapbox Studio (ask Leigh for account info), GL JS API
+* GitHub Pages (Jekyll)
 
 ## Structure
 Basemap, Tileset, Dataset
@@ -24,7 +26,8 @@ Shape file (.shp) contains point / line / polygon
 * To click on points for more info > Display a popup on click > using Mapbox Classic / Leaflet > Mapbox GL JS (Mapbox is built on top of Leaflet) `<div class="leaflet-popup-pane"></div>`  > GeoJSON provides keys & values
 
 ## Questions/To-Do List
-* Input box for address
+* Separating UI from data
+* Adding input box for address
 * Where is the geodata/coordinates stored on Mapbox? > back-end?
 * Referring to data
 * Returning [Mapbox geocoder](https://www.mapbox.com/mapbox-gl-js/example/mapbox-gl-geocoder/) > Where is search bar getting the location? https://github.com/codelaboc/CA-Stormwater-Data-Challenge/issues/9
