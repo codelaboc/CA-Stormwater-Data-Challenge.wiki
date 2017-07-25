@@ -39,7 +39,7 @@ https://www.mapbox.com/mapbox-gl-js/example/popup/
 
 # Resources for writing documentation 
 
-* @kosamari
+* [@kosamari's tweet](https://twitter.com/kosamari/status/838230992951328768)
   - subject-verb-object (active voice)
   - include “signposts” (words that help relate parts of a sentence)
   - eliminate ambiguity
