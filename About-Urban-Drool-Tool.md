@@ -3,6 +3,8 @@ _Welcome to the Urban Drool Tool docs!_
 # Project 
 [Project board](https://github.com/codelaboc/CA-Stormwater-Data-Challenge/projects/1)
 
+## Setup
+
 ## Tools
 * .zip of data in R (includes .dbf) from OC Public Works & Moulton Niguel Water District
 * Mapbox Studio (ask Leigh for account info), GL JS API
