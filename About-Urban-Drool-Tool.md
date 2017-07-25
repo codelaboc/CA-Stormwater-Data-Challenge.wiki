@@ -7,11 +7,11 @@ _Welcome to the Urban Drool Tool docs!_
 
 ## Tools
 * .zip of data in R (includes .dbf) from OC Public Works & Moulton Niguel Water District
-* Mapbox Studio (ask Leigh for account info), GL JS API
+* Mapbox Studio (ask a CodeLab organizer for account info), GL JS API
 * GitHub Pages (Jekyll)
 
 ## Structure
-Basemap, Tileset, Dataset
+Basemap, Tileset, Dataset (provided by CA Data Collaborative)
 
 Shape file (.shp) contains point / line / polygon
 * bright blue point = discharge points (stormwater drains)
