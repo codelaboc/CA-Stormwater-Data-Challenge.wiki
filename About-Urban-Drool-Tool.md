@@ -1,27 +1,28 @@
 _Welcome to the Urban Drool Tool docs!_
 
 # Project 
-[Project board](https://github.com/codelaboc/CA-Stormwater-Data-Challenge/projects/1)
+View and suggest tasks (by opening an Issue) on the [Project board](https://github.com/codelaboc/CA-Stormwater-Data-Challenge/projects/1).
 
 ## Setup
+Theresa has documented [how we set up our GitHub Pages site with Jekyll.](https://github.com/codelaboc/CA-Stormwater-Data-Challenge/wiki/Working-with-GH-Pages-&-Jekyll)
 
 ## Tools
 * .zip of data in R (includes .dbf) from OC Public Works & Moulton Niguel Water District
-* Mapbox Studio (ask a CodeLab organizer for account info), GL JS API
-* GitHub Pages (Jekyll)
+* Mapbox [Studio](https://www.mapbox.com/mapbox-studio/) (ask a CodeLab organizer for account info), [GL JS API](https://www.mapbox.com/mapbox-gl-js/api/)
+* [GitHub Pages](https://pages.github.com/) (Jekyll)
 
 ## Structure
 Basemap, Tileset, Dataset (provided by CA Data Collaborative)
 
 Shape file (.shp) contains point / line / polygon
-* bright blue point = discharge points (stormwater drains)
-* orange polygon (set at 0 fill color opacity) = census blocks
-* light blue polygon = discharge tributaries
+* Bright blue point = discharge points (stormwater drains)
+* Orange polygon (set at 0 fill color opacity) = census blocks
+* Light blue polygon = discharge tributaries
 
 ## Tips
-* blue is best for water-related data
-* points/lines are most visible when layered on top of polygons
-* [bleeding map canvas with CSS](https://github.com/codelaboc/CA-Stormwater-Data-Challenge/issues/7)
+* Blue is best for water-related data
+* Points/lines are most visible when layered on top of polygons
+* [Bleeding map canvas with CSS](https://github.com/codelaboc/CA-Stormwater-Data-Challenge/issues/7)
 
 ## Features
 
@@ -39,20 +40,17 @@ Shape file (.shp) contains point / line / polygon
 * When map loads, add an empty feature collection so we can put a point in it
   - Markers on this layer
   - ev = event
-  - getSource
+  - `getSource`
 * How to do a popup in Mapbox GL
-
-https://www.mapbox.com/mapbox-gl-js/example/point-from-geocoder-result/
-https://www.mapbox.com/mapbox-gl-js/example/popup/
+  - [Set a point after Geocoder result](https://www.mapbox.com/mapbox-gl-js/example/point-from-geocoder-result/)
+  - [Display a popup](https://www.mapbox.com/mapbox-gl-js/example/popup/)
 
 # Resources for writing documentation 
 
 * [@kosamari's tweet](https://twitter.com/kosamari/status/838230992951328768)
-  - subject-verb-object (active voice)
-  - include “signposts” (words that help relate parts of a sentence)
-  - eliminate ambiguity
-  - avoid uncommon words and nonliteral usages (like slang or irony)
-  - rewrite text that does translate literally
-* http://webstandardssherpa.com/reviews/wayfinding-writing-for-accessibility/
-* Example documentation: https://devdocs.io/ 
-* https://github.com/adobe/brackets/wiki/How-to-Report-an-Issue
+  - Subject-Verb-Object (active voice)
+  - Include “signposts” (words that help relate parts of a sentence)
+  - Eliminate ambiguity
+  - Avoid uncommon words and nonliteral usages (like slang or irony)
+  - Rewrite text that does translate literally
+* Example docs: [DevDocs](https://devdocs.io/), ["How to Report an Issue"](https://github.com/adobe/brackets/wiki/How-to-Report-an-Issue) for Adobe Brackets, ["Wayfinding: Writing for Accessibility"](http://webstandardssherpa.com/reviews/wayfinding-writing-for-accessibility/) by @nicoleslaw  
